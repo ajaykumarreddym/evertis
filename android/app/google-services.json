@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73039039888",
+    "project_id": "evertis-ac11b",
+    "storage_bucket": "evertis-ac11b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73039039888:android:2a14279027848db6917715",
+        "android_client_info": {
+          "package_name": "com.evertis.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBId6fIHCxTSs7WecKDhv1CXTkbAB1OooY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
